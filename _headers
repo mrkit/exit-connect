@@ -1,2 +1,5 @@
 /_Archive/*
   X-Robots-Tag: noindex
+/text/*
+  X-Robots-Tag: noindex, nofollow
+  Referrer-Policy: no-referrer

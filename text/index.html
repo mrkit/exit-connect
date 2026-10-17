@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Text EXIT Connect</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500&display=swap">
+<style>
+:root{--paper:#FCFAF7;--ink:#2E2D2C;--text:#4B4845;--muted:#8A837D;--tan:#D9C7B2;--mint:#CFE8E1;--teal:#14838F}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:var(--paper);color:var(--text);font-family:Poppins,system-ui,sans-serif;font-weight:400;display:grid;place-items:center;padding:24px 16px}
+main{width:100%;max-width:420px;display:grid;gap:18px;text-align:center}
+.brand{font-family:Georgia,serif;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);font-size:.9rem}
+.brand em{font-style:italic;letter-spacing:.05em;text-transform:none;color:var(--teal);font-size:1.2em}
+p{margin:0;line-height:1.6}
+.to{font-weight:500;color:var(--ink)}
+.msg{text-align:left;background:#fff;border:1px solid var(--tan);border-radius:14px;padding:14px 16px;white-space:pre-wrap;word-break:break-word;color:var(--ink)}
+.btn{display:block;width:100%;font:inherit;font-weight:500;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;text-align:center;padding:18px;border-radius:999px;border:1px solid #B9DCD3;background:var(--mint);color:var(--ink);cursor:pointer}
+.btn.plain{background:transparent;border-color:var(--tan);padding:14px}
+small{color:var(--muted);font-size:.68rem;letter-spacing:.08em;line-height:1.7}
+[hidden]{display:none!important}
+</style>
+</head><body>
+<main>
+  <div class="brand">EXIT <em>Connect</em></div>
+  <div id="ok" hidden>
+    <div style="display:grid;gap:16px">
+      <p>Opening Messages to <span class="to" id="to"></span>…</p>
+      <div class="msg" id="msg" hidden></div>
+      <a class="btn" id="open" href="#">Open Messages</a>
+      <button class="btn plain" id="copy" type="button" hidden>Copy message</button>
+    </div>
+  </div>
+  <p id="bad" hidden>This text link isn't valid.</p>
+  <small>EXIT Realty Connections · 149 Main Street, Hackettstown, NJ 07840<br>Each office is independently owned and operated</small>
+</main>
+<script>
+(function(){
+  // Builds the sms: link from the query string, or returns null if "to" is invalid.
+  function smsLink(search, ua, platform){
+    var q=new URLSearchParams(search);
+    // A literal "+" in a query string decodes to a space, so restore it.
+    var to=(q.get('to')||'').replace(/^ /,'+').trim();
+    if(!/^\+\d{10,15}$/.test(to)) return null;
+    var body=(q.get('body')||'').slice(0,1000);
+    var apple=/iPhone|iPad|iPod|Macintosh|Mac OS X/.test(ua)||/^(Mac|iPhone|iPad)/.test(platform||'');
+    var link='sms:'+to;
+    if(body) link+=(apple?'&':'?')+'body='+encodeURIComponent(body);
+    return {to:to, body:body, href:link};
+  }
+  if(typeof module!=='undefined'){ module.exports=smsLink; return; }
+
+  var r=smsLink(location.search, navigator.userAgent, navigator.platform);
+  if(!r){ document.getElementById('bad').hidden=false; return; }
+  document.getElementById('ok').hidden=false;
+  document.getElementById('to').textContent=r.to;
+  document.getElementById('open').href=r.href;
+  if(r.body){
+    var m=document.getElementById('msg'); m.textContent=r.body; m.hidden=false;
+    var c=document.getElementById('copy');
+    if(navigator.clipboard){
+      c.hidden=false;
+      c.addEventListener('click',function(){
+        navigator.clipboard.writeText(r.body).then(function(){ c.textContent='Copied'; },function(){ c.textContent='Copy failed'; });
+      });
+    }
+  }
+  location.href=r.href;
+})();
+</script>
+</body></html>
