@@ -52,6 +52,8 @@ small{color:var(--muted);font-size:.68rem;letter-spacing:.08em;line-height:1.7}
   if(typeof module!=='undefined'){ module.exports=smsLink; return; }
 
   var r=smsLink(location.search, navigator.userAgent, navigator.platform);
+  // Drop the number and message from the address before Cloudflare's injected analytics reads it.
+  try{ history.replaceState(null,'',location.pathname); }catch(e){}
   if(!r){ document.getElementById('bad').hidden=false; return; }
   document.getElementById('ok').hidden=false;
   document.getElementById('to').textContent=r.to;
