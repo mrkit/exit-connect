@@ -3,3 +3,8 @@
 /text/*
   X-Robots-Tag: noindex, nofollow
   Referrer-Policy: no-referrer
+
+# Images: a week in the browser and at Cloudflare, in place of Pages' default
+# of four hours with revalidation.
+/img/*
+  Cache-Control: public, max-age=604800

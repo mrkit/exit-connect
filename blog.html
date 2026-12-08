@@ -113,6 +113,8 @@ header.top.solid nav.main a.join{color:var(--teal)}
 .meet dd{margin:2px 0 0;font-family:var(--display);font-size:1.05rem;color:var(--ink);user-select:all}
 .meet .badges{display:flex;align-items:center;gap:12px}
 .meet .badges img{width:64px}
+.meet .marks{display:flex;align-items:center;gap:24px;margin-top:14px;flex-wrap:wrap}
+.meet .marks img{height:auto;max-width:none}
 
 /* 2. Choose your path */
 .paths{background:var(--paper)}
@@ -480,7 +482,7 @@ body.modal-open{overflow:hidden}
         </div>
       </a>
       <a class="bcard" href="blog/moss-adds-value">
-        <div class="ph"><img src="img/stone-house.jpg" alt="Stone farmhouse surrounded by mature trees in a green valley"></div>
+        <div class="ph"><img src="img/stone-house.jpg" alt="Stone farmhouse surrounded by mature trees in a green valley" loading="lazy" decoding="async"></div>
         <div class="tx">
         <span class="eyebrow">Sell</span>
         <h2 class="caps">Adding property value: when moss is an asset, not a problem</h2>
@@ -489,7 +491,7 @@ body.modal-open{overflow:hidden}
         </div>
       </a>
       <a class="bcard" href="blog/how-to-buy-land-to-build-a-home">
-        <div class="ph"><img src="img/lot-24.jpg" alt="Staked building lot with a lot number sign and silt fence"></div>
+        <div class="ph"><img src="img/lot-24.jpg" alt="Staked building lot with a lot number sign and silt fence" loading="lazy" decoding="async"></div>
         <div class="tx">
         <span class="eyebrow">Build</span>
         <h2 class="caps">How to buy land</h2>
@@ -498,7 +500,7 @@ body.modal-open{overflow:hidden}
         </div>
       </a>
       <a class="bcard" href="blog/do-what-you-love">
-        <div class="ph"><img src="img/greenhouse.jpg" alt="Victorian glass greenhouse on a stone base"></div>
+        <div class="ph"><img src="img/greenhouse.jpg" alt="Victorian glass greenhouse on a stone base" loading="lazy" decoding="async"></div>
         <div class="tx">
         <span class="eyebrow">Join EXIT</span>
         <h2 class="caps">Do what you love: a real estate career built on what you care about</h2>
@@ -514,7 +516,7 @@ body.modal-open{overflow:hidden}
 <!-- CLOSING: MEET YOUR REALTOR -->
 <footer class="meet" id="about">
   <div class="wrap grid">
-    <div class="portrait"><img src="img/ec-headshot.jpg" alt="Maria Mandap-Fraguada, REALTOR®"></div>
+    <div class="portrait"><img src="img/ec-headshot.jpg" alt="Maria Mandap-Fraguada, REALTOR®" loading="lazy" decoding="async"></div>
     <div class="copy">
       <span class="eyebrow">Meet your REALTOR®</span>
       <h2 class="caps lg">On <span class="script">your</span> side</h2>
@@ -529,10 +531,13 @@ body.modal-open{overflow:hidden}
         <div><dt>Email</dt><dd><a href="mailto:hello@exitconnect.me">hello@exitconnect.me</a></dd></div>
       </dl>
       <div class="badges">
-        <img src="img/badge-crem.png" alt="Certified Real Estate Marketer">
-        <img src="img/badge-newhome.png" alt="New Home Certified Professional">
+        <img src="img/badge-crem.png" alt="Certified Real Estate Marketer" loading="lazy" decoding="async">
+        <img src="img/badge-newhome.png" alt="New Home Certified Professional" loading="lazy" decoding="async">
       </div>
-      <img class="eho" src="img/realtor-eho-trim.png" alt="REALTOR® and Equal Housing Opportunity" style="height:52px;width:auto;filter:brightness(0);opacity:.55;margin-top:4px">
+      <div class="marks">
+        <img src="img/eho.png" alt="Equal Housing Opportunity" width="50" height="48" loading="lazy" decoding="async">
+        <img src="img/mls-realtor.png" alt="REALTOR® MLS, Multiple Listing Service" width="142" height="40" loading="lazy" decoding="async">
+      </div>
     </div>
   </div>
 </footer>
@@ -540,7 +545,7 @@ body.modal-open{overflow:hidden}
 <div class="strip">
   <div class="wrap">
     <div class="left">
-      <img src="img/exit-logo.png" alt="EXIT Realty Connections">
+      <img src="img/exit-logo.png" alt="EXIT Realty Connections" loading="lazy" decoding="async">
       <div style="display:grid;gap:2px">
         <span class="who">Maria Mandap-Fraguada<span class="rt"><span class="dot"> · </span>REALTOR®</span></span>
         <span class="addr-line"><span class="brk">EXIT Realty Connections</span><span class="dot"> · </span><span class="brk">149 Main Street, Hackettstown, NJ 07840</span></span>

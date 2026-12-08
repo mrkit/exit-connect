@@ -55,3 +55,31 @@ not grow, and the old version stays browsable without checking out history. It w
 already public, so serving it at `/_Archive/` exposes nothing new.
 
 **Rejected:** deleting them and relying on git history (commit `d9804b6`) alone.
+
+## 2026-12-08: Images resized to their drawn size; MLS logo beside Equal Housing
+
+**Chosen:** every image in `img/` is resized from its original to about twice
+the largest size it is drawn at (measured with headless Chrome at 1440 px
+wide) and recompressed (JPEG quality 62 to 72, WebP 72 to 75, palette PNG).
+Total image weight went from 4.1 MB to 1.4 MB, the home page's from about
+3.3 MB to 1.2 MB. Every image but the first on a page loads lazily, except the
+one in the hidden tab panel. `_headers` gives `/img/*` a week's cache in
+place of Pages' four hours with revalidation.
+
+The owner sent NAR's 2025 MLS logos and the 2020 MLS logo guide. The
+REALTOR-plus-Equal-Housing image is replaced by two images: Equal Housing,
+and the black REALTOR MLS cobrand (an approved version, unaltered, 40 px
+tall, 24 px apart, above the guide's 15 px minimum and its clear space of half
+the block-R's width). The cobrand carries the block-R and "REALTOR", so the
+separate REALTOR mark went. Both show in full black: the old grey filter on
+the combined image would have recoloured the MLS logo into a version the
+guide does not list.
+
+**Why:** some photo requests took 12 to 59 seconds to finish on 2026-12-08
+while a Cloudflare speed-test file of the same size took 0.14 s; smaller and
+fewer requests make those stalls rarer. The owner asked for the MLS logo.
+
+**Rejected:** converting every photo to WebP with new file names (more
+changes to every page for a further saving not measured); the blue MLS
+version (the page's marks are monochrome); keeping the grey filter on the
+MLS logo (not an approved version).

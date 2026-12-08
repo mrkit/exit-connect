@@ -118,6 +118,8 @@ header.top.solid nav.main a.join{color:var(--teal)}
 .meet dd{margin:2px 0 0;font-family:var(--display);font-size:1.05rem;color:var(--ink);user-select:all}
 .meet .badges{display:flex;align-items:center;gap:12px}
 .meet .badges img{width:64px}
+.meet .marks{display:flex;align-items:center;gap:24px;margin-top:14px;flex-wrap:wrap}
+.meet .marks img{height:auto;max-width:none}
 
 /* 2. Choose your path */
 .paths{background:var(--paper)}
@@ -492,19 +494,19 @@ body.modal-open{overflow:hidden}
     </div>
     <div class="path-grid">
       <a class="path" href="#how" data-tab="sell">
-        <div class="ph"><img src="img/sofa-circle.jpg" alt="Mint sofa in a bright room"></div>
+        <div class="ph"><img src="img/sofa-circle.jpg" alt="Mint sofa in a bright room" loading="lazy" decoding="async"></div>
         <div class="tx"><h3>Sell</h3><p>Pricing, preparation and marketing that make the most of your home.</p><span class="go">See the selling plan →</span></div>
       </a>
       <a class="path" href="#how" data-tab="buy">
-        <div class="ph"><img src="img/teal-shutters.jpg" alt="White colonial with teal shutters"></div>
+        <div class="ph"><img src="img/teal-shutters.jpg" alt="White colonial with teal shutters" loading="lazy" decoding="async"></div>
         <div class="tx"><h3>Buy</h3><p>From pre-approval to closing day, a calm guide through every step.</p><span class="go">See the buying plan →</span></div>
       </a>
       <a class="path" href="#how" data-tab="build">
-        <div class="ph"><img src="img/lot-plan.jpg" alt="Subdivision lot plan"></div>
+        <div class="ph"><img src="img/lot-plan.jpg" alt="Subdivision lot plan" loading="lazy" decoding="async"></div>
         <div class="tx"><h3>Build</h3><p>Land, new construction and development, from the lot plan to the keys.</p><span class="go">See the building plan →</span></div>
       </a>
       <a class="path join-card" href="#career" data-modal="join">
-        <div class="ph"><img src="img/thirty-green.jpg" alt="EXIT Realty 30 Years of Excellence"></div>
+        <div class="ph"><img src="img/thirty-green.jpg" alt="EXIT Realty 30 Years of Excellence" loading="lazy" decoding="async"></div>
         <div class="tx"><h3>Join EXIT</h3><p>Build your real estate career with a working agent in your corner.</p><span class="go">Explore a career →</span></div>
       </a>
     </div>
@@ -521,9 +523,9 @@ body.modal-open{overflow:hidden}
       <p class="sub">Buying, selling, building a home or building a career. Work with an agent who knows real estate from the ground up.</p>
     </div>
     <div class="gallery">
-      <figure class="g1"><img src="img/greenhouse.jpg" alt="Victorian glass greenhouse on a stone base"><figcaption>Room to grow, with properties big enough for gardens, a greenhouse and some breathing room.</figcaption></figure>
-      <figure class="g2"><img src="img/stone-house.jpg" alt="Stone farmhouse in a green spring valley"><figcaption>Stone farmhouses and country homes with history in every wall.</figcaption></figure>
-      <figure class="g3"><img src="img/sunflowers.jpg" alt="Sunflower field under a blue sky"><figcaption>Pick-your-own farms and summer fields just minutes from home.</figcaption></figure>
+      <figure class="g1"><img src="img/greenhouse.jpg" alt="Victorian glass greenhouse on a stone base" loading="lazy" decoding="async"><figcaption>Room to grow, with properties big enough for gardens, a greenhouse and some breathing room.</figcaption></figure>
+      <figure class="g2"><img src="img/stone-house.jpg" alt="Stone farmhouse in a green spring valley" loading="lazy" decoding="async"><figcaption>Stone farmhouses and country homes with history in every wall.</figcaption></figure>
+      <figure class="g3"><img src="img/sunflowers.jpg" alt="Sunflower field under a blue sky" loading="lazy" decoding="async"><figcaption>Pick-your-own farms and summer fields just minutes from home.</figcaption></figure>
     </div>
     <div class="gallery-dots" aria-label="Photo navigation"></div>
   </div>
@@ -539,7 +541,7 @@ body.modal-open{overflow:hidden}
       <div class="towns"><span>Warren</span><span>Morris</span><span>Hunterdon</span><span>Sussex</span></div>
     </div>
   </div>
-  <div class="bleed"><img src="img/garden-row-wide.jpg" alt="Townhouses rising behind flowering bushes" style="aspect-ratio:3/1;object-position:50% 0%"></div>
+  <div class="bleed"><img src="img/garden-row-wide.jpg" alt="Townhouses rising behind flowering bushes" style="aspect-ratio:3/1;object-position:50% 0%" loading="lazy" decoding="async"></div>
 </section>
 
 <!-- 3. HOW IT WORKS -->
@@ -562,7 +564,7 @@ body.modal-open{overflow:hidden}
     </div>
 
     <div class="panel" role="tabpanel" id="p-sell" aria-labelledby="t-sell">
-      <div class="pic"><img src="img/barn.jpg" alt="Red barn beyond a wheat field" style="object-position:50% 70%"></div>
+      <div class="pic"><img src="img/barn.jpg" alt="Red barn beyond a wheat field" style="object-position:50% 70%" loading="lazy" decoding="async"></div>
       <div class="body">
         <h3 class="caps md"><span class="script" style="font-size:2.2em;text-transform:none;letter-spacing:0;vertical-align:-.15em">Relax</span> we do the work for you</h3>
         <p>Every property and every seller's goals are different. Guidance on value, preparation, positioning and marketing makes a real difference, and makes the move to what comes next as seamless as possible.</p>
@@ -572,7 +574,7 @@ body.modal-open{overflow:hidden}
     </div>
 
     <div class="panel" role="tabpanel" id="p-buy" aria-labelledby="t-buy" hidden>
-      <div class="pic"><img src="img/teal-shutters.jpg" alt="White colonial home with teal shutters"></div>
+      <div class="pic"><img src="img/teal-shutters.jpg" alt="White colonial home with teal shutters" loading="lazy" decoding="async"></div>
       <div class="body">
         <h3 class="caps md"><span class="script" style="font-size:2.2em;text-transform:none;letter-spacing:0;vertical-align:-.15em">Welcome</span> home</h3>
         <p>Buying a home is about more than finding a property you love. From value and financing to negotiating the right terms and navigating inspections, you make informed decisions and move confidently toward homeownership.</p>
@@ -608,7 +610,7 @@ body.modal-open{overflow:hidden}
       </ul>
     </div>
     <div class="side">
-    <div class="pic"><img src="img/streetscape.webp" alt="Illustration of a historic Main Street with the Warren County Surrogate's Office, a green Victorian and a red brick storefront"></div>
+    <div class="pic"><img src="img/streetscape.webp" alt="Illustration of a historic Main Street with the Warren County Surrogate's Office, a green Victorian and a red brick storefront" loading="lazy" decoding="async"></div>
     <form class="card lead" data-form="Join EXIT" novalidate>
       <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
       <h3 class="caps md">Book a confidential chat</h3>
@@ -631,7 +633,7 @@ body.modal-open{overflow:hidden}
 <!-- MEET YOUR REALTOR -->
 <section class="meet" id="about">
   <div class="wrap grid">
-    <div class="portrait"><img src="img/ec-headshot.jpg" alt="Maria Mandap-Fraguada, REALTOR®"></div>
+    <div class="portrait"><img src="img/ec-headshot.jpg" alt="Maria Mandap-Fraguada, REALTOR®" loading="lazy" decoding="async"></div>
     <div class="copy">
       <span class="eyebrow">Meet your REALTOR®</span>
       <h2 class="caps lg">On <span class="script">your</span> side</h2>
@@ -646,10 +648,13 @@ body.modal-open{overflow:hidden}
         <div><dt>Email</dt><dd><a href="mailto:hello@exitconnect.me">hello@exitconnect.me</a></dd></div>
       </dl>
       <div class="badges">
-        <img src="img/badge-crem.png" alt="Certified Real Estate Marketer">
-        <img src="img/badge-newhome.png" alt="New Home Certified Professional">
+        <img src="img/badge-crem.png" alt="Certified Real Estate Marketer" loading="lazy" decoding="async">
+        <img src="img/badge-newhome.png" alt="New Home Certified Professional" loading="lazy" decoding="async">
       </div>
-      <img class="eho" src="img/realtor-eho-trim.png" alt="REALTOR® and Equal Housing Opportunity" style="height:52px;width:auto;filter:brightness(0);opacity:.55;margin-top:4px">
+      <div class="marks">
+        <img src="img/eho.png" alt="Equal Housing Opportunity" width="50" height="48" loading="lazy" decoding="async">
+        <img src="img/mls-realtor.png" alt="REALTOR® MLS, Multiple Listing Service" width="142" height="40" loading="lazy" decoding="async">
+      </div>
     </div>
   </div>
 </section>
@@ -657,7 +662,7 @@ body.modal-open{overflow:hidden}
 <!-- 6. CONTACT -->
 <section class="contact" id="contact">
   <div class="wrap band">
-    <div class="scene"><img src="img/house.webp" alt="Watercolor cottage with blue hydrangeas and a mailbox"></div>
+    <div class="scene"><img src="img/house.webp" alt="Watercolor cottage with blue hydrangeas and a mailbox" loading="lazy" decoding="async"></div>
     <div class="band-body">
       <div class="band-head">
         <h2 class="caps md">Contact us</h2>
@@ -681,7 +686,7 @@ body.modal-open{overflow:hidden}
 <div class="strip">
   <div class="wrap">
     <div class="left">
-      <img src="img/exit-logo.png" alt="EXIT Realty Connections">
+      <img src="img/exit-logo.png" alt="EXIT Realty Connections" loading="lazy" decoding="async">
       <div style="display:grid;gap:2px">
         <span class="who">Maria Mandap-Fraguada<span class="rt"><span class="dot"> · </span>REALTOR®</span></span>
         <span class="addr-line"><span class="brk">EXIT Realty Connections</span><span class="dot"> · </span><span class="brk">149 Main Street, Hackettstown, NJ 07840</span></span>
