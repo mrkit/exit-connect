@@ -16,7 +16,7 @@ Everything committed is publicly served, so keep internal files out of git
 | `index.html`, `blog.html`, `guides.html` | Home, blog list and free guides pages |
 | `blog/` | The four article pages |
 | `img/` | All photos and logos the pages use |
-| `favicon.svg`, `favicon.png`, `apple-touch-icon.png` | The bubble icon for browser tabs, search results and phone home screens |
+| `favicon.png`, `apple-touch-icon.png` | The watercolor cottage (from `img/house.webp`) for browser tabs, search results and phone home screens |
 | `img/share.jpg` | The picture shown when a link to the site is shared (1200 x 630). Articles use their own photo. |
 | `sitemap.xml`, `robots.txt` | Search engine files. Add each new article to the sitemap. |
 | `privacy.html` | Privacy Policy page. Embeds the brokerage's (EXIT Realty Connections) policy from Thryv. Meta lead ads link here, so keep the URL `/privacy`. |
